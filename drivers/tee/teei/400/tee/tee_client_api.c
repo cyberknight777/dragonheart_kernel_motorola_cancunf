@@ -65,7 +65,7 @@ static inline long ioctl(struct file *filp, unsigned int cmd, void *arg)
 
 static inline int close(int fd)
 {
-	return __close_fd(current->files, fd);
+	return close_fd(fd);
 }
 
 static DEFINE_MUTEX(teec_mutex);
